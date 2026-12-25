@@ -1,5 +1,7 @@
 # Clean Pump Bot — Survival First
 
+[![make.fun](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280.svg)](https://make.fun/bounty/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
+
 ![rank](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/gunawanp-ux/pump-clean-bot-20261225/rank.svg)
 ![reward](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/gunawanp-ux/pump-clean-bot-20261225/reward.svg)
 
